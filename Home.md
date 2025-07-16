@@ -5,11 +5,11 @@ Welcome to the official documentation for Inventory Tracker, a modern asset mana
 Inventory Tracker is a full-stack web application that helps organizations manage computer inventories. It includes a .NET 9 backend and a frontend built with vanilla JavaScript and Bootstrap. The system supports full CRUD operations, user-to-device assignments, and status monitoring.
 
 ## Features
-*     💻 Computer Management: CRUD operations for computer assets.
-*     👥 User Assignments: Assign/unassign computers to users.
-*     🛠️ Detailed Asset Info: Track specs, serials, warranty, and purchase data.
-*     📊 Status & Filtering: Real-time status + client-side filters and pagination.
-*     📱 Responsive UI: Bootstrap-powered layout for all devices.
+*   💻 Computer Management: CRUD operations for computer assets.
+*   👥 User Assignments: Assign/unassign computers to users.
+*   🛠️ Detailed Asset Info: Track specs, serials, warranty, and purchase data.
+*   📊 Status & Filtering: Real-time status + client-side filters and pagination.
+*   📱 Responsive UI: Bootstrap-powered layout for all devices.
 
 ## Architecture
 ### Backend (.NET 9 + SQLite)
@@ -29,16 +29,16 @@ Inventory Tracker is a full-stack web application that helps organizations manag
 * [Node.js](https://nodejs.org/) (optional for local frontend server)
 * Git + code editor (e.g., VS Code)
 
-## 1. Backend
- `git clone https://github.com/jnrpurin/AssetLink.git`
- `cd AssetLink/solution/backend/InventoryTracker`
- `dotnet restore`
- `dotnet ef database update`
- `dotnet run`
+### 1. Backend
+     git clone https://github.com/jnrpurin/AssetLink.git
+     cd AssetLink/solution/backend/InventoryTracker
+     dotnet restore
+     dotnet ef database update
+     dotnet run
 
-## 2. Frontend
- `cd ../../frontend/Inventory-frontend`
- `npx http-server .`
+### 2. Frontend
+     cd ../../frontend/Inventory-frontend
+     npx http-server .
 
 ## Testing
 ### Unit Tests
