@@ -13,10 +13,10 @@ Inventory Tracker is a full-stack web application that helps organizations manag
 
 ## Architecture
 ### Backend (.NET 9 + SQLite)
-*     Framework: ASP.NET Core 9
-*     ORM: Entity Framework Core
-*     Layers: Controllers, Services, Repositories, DTOs, AutoMapper Profiles
-*     Database: SQLite with InventoryDbContext
+* Framework: ASP.NET Core 9
+* ORM: Entity Framework Core
+* Layers: Controllers, Services, Repositories, DTOs, AutoMapper Profiles
+* Database: SQLite with InventoryDbContext
 
 ### Frontend (Vanilla JS + Bootstrap)
 * Core: ES Modules, Bootstrap 5.3
